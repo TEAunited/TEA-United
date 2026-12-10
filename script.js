@@ -7,35 +7,35 @@ const jugadores = {
         nombre: "FELIPE MARTÍNEZ",
         posicion: "DELANTERO · THE BEST · BOTA DE ORO",
         descripcion: "Jugador polivalente y reciente ganador del The Best de TEA United 2026.",
-        foto: "fotos/felipe.jpg",
+        foto: "felipe.jpg",
         instagram: "https://www.instagram.com/p1pe_mvrtinez?knvt=MXM3M2R0dTUxZzJscA=="
     },
     andres: {
         nombre: "ANDRÉS ROJAS",
         posicion: "JUGADOR",
         descripcion: "Aporta en labores defensivas, despejes y asistencias para el equipo.",
-        foto: "fotos/andres.jpg",
+        foto: "andres.jpg",
         instagram: "https://www.instagram.com/panic.4tt4ck?gwpx=ZWg0eWIxNndmNXMz"
     },
     franco: {
         nombre: "FRANCO ARTEAGA",
         posicion: "DELANTERO",
         descripcion: "Delantero Centro con hambre de gol.",
-        foto: "fotos/franco.jpg",
+        foto: "franco.jpg",
         instagram: "https://www.instagram.com/thornfulwonder?cnvx=MXdlMTZ2ZHBjdGZnYQ=="
     },
     miguel: {
         nombre: "MIGUEL ALFARO",
         posicion: "PORTERO",
         descripcion: "Guardameta de TEA United.",
-        foto: "fotos/miguel.jpg",
+        foto: "miguel.jpg",
         instagram: "https://www.instagram.com/malf0ox_35?knvt=bHlwdGM4c3Y4ZzBt"
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
         posicion: "JUGADOR",
         descripcion: "Mediocampista que aporta con jugadas a gol y presión al rival.",
-        foto: "fotos/lukas.jpg",
+        foto: "lukas.jpg",
         instagram: ""
     }
 };
