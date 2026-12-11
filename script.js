@@ -6,7 +6,7 @@ const jugadores = {
     felipe: {
         nombre: "FELIPE MARTÍNEZ",
         posicion: "JUGADOR",
-        descripcion: "Jugador polivalente y reciente ganador del The Best de TEA United 2026.",
+        descripcion: "Jugador polivalente y vigente ganador del The Best de TEA United 2026.",
         foto: "felipe.jpg",
         instagram: "https://www.instagram.com/p1pe_mvrtinez?knvt=MXM3M2R0dTUxZzJscA=="
     },
@@ -26,7 +26,7 @@ const jugadores = {
     },
     miguel: {
         nombre: "MIGUEL ALFARO",
-        posicion: "PORTERO",
+        posicion: "JUGADOR",
         descripcion: "Guardameta de TEA United.",
         foto: "miguel.jpg",
         instagram: "https://www.instagram.com/malf0ox_35?knvt=bHlwdGM4c3Y4ZzBt"
