@@ -46,7 +46,7 @@ const jugadores = {
 const entrevistas = {
     felipe: [
         ["¿Qué se siente ser considerado el mejor jugador de TEA United? (Premio The Best 2026)", "La verdad es increíble, se demostró en cada partido, pero esto es gracias a mis compañeros por intentar demostrar que podemos competir"],
-        ["¿Cuál de todos tus goles consideras el más importante?", "En el que probé tirar desde lejos y rozó el poste, ya que nos dió chance y confianza para jugar y dar el máximo"],
+        ["¿Cuál de todos tus goles consideras el más importante?", "En el que ibamos perdiendo y me pasé a dos defensas y anoté, ya que nos dió chance y confianza para jugar y dar el máximo"],
         ["¿Crees que el equipo depende demasiado de tus goles?", "No tanto, la verdad, depende de la confianza que tengamos en cada partido para intentar sacar ventaja"],
         ["¿Qué haces para mantener tu nivel goleador?", "Entreno varias veces a la semana y prácticamente todos los días respiro fútbol, no hay ningún día que no haga algo que tenga que ver con este lindo deporte"],
         ["¿Quién es el compañero que mejor te entiende dentro de la cancha?", "La verdad no hay ninguno en específico, todos somos un equipo, eso nos hace valer dentro de la cancha ya que nos conocemos entre todos"],
