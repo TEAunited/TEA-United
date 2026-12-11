@@ -53,7 +53,9 @@ const entrevistas = {
         ["¿Te consideras el líder futbolístico del equipo?", "La verdad puede que hayan momentos en los que motive y intente buscar más jugadas a gol pero eso no me da el brazalete"],
         ["¿Qué opinas de los delanteros que compiten contigo por un puesto?", "Que son gays (Franco)"],
         ["¿Cuál es tu próximo objetivo personal con TEA United?", "Me gustaría motivar a los chicos a no abandonar el deporte y ayudarlos a ganar en cada partido."]
-    ],
+    ["¿Qué momento vivido con TEA United guardarías como uno de tus mejores recuerdos, independientemente del resultado?", "En el momento en el que jugamos nuestro primer partido, que aun que perdimos, ese fue el inicio de algo muy lindo"],
+    ["Si tuvieras que definir a TEA United en una sola frase, ¿cuál sería y por qué?", "Diría DIVERSIÓN ya que la mayoría de los partidos siempre va a haber una vez en la que vamos a reirnos y/o celebrar de forma divertida"]
+],
     andres: [
         ["¿Qué es lo que más aportas al equipo?", "Intento aportar compromiso, esfuerzo y ayudar al equipo tanto en defensa como en ataque."],
         ["¿Cuál ha sido tu mejor recuerdo en TEA United?", "Uno de mis mejores recuerdos es compartir los partidos y momentos importantes con el equipo."],
@@ -81,7 +83,9 @@ const entrevistas = {
         ["¿Cuál consideras que ha sido tu mayor aprendizaje desde que comenzaste?", "Que hay cosas en las que puedo ser bueno."],
         ["¿Qué haces cuando cometes un error que termina en gol?", "Primero me frustro y pido disculpas a todo el equipo, y después sigo normalmente con el partido."],
         ["¿Qué le prometes a la afición de TEA United para los próximos partidos?", "Mejorar y tener al menos un partido sin recibir goles."]
-    ],
+        ["¿Qué crees que necesita TEA United para convertirse en un equipo más competitivo?", "Tener mas disciplina y tomarse mas enserio los partidos ademas de estar todo el partido enfocados en ganar"],
+    ["Si pudieras cambiar algo de tu rendimiento en los partidos anteriores, ¿qué cambiarías?", "Recibir menos goles"]
+],
     lukas: [
         ["¿Cómo describirías tu forma de jugar?", "Intento adaptarme a lo que necesita el equipo y dar lo mejor de mí en cada partido."],
         ["¿Qué es lo que más te gusta del equipo?", "Compartir con mis compañeros y ser parte de TEA United."],
