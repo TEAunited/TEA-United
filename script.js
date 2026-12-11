@@ -60,9 +60,17 @@ const entrevistas = {
         ["¿Qué te gustaría conseguir con el club?", "Me gustaría que sigamos creciendo y consiguiendo buenos resultados."]
     ],
     franco: [
-        ["¿Cómo definirías tu estilo de juego?", "Me gusta participar en ataque, buscar espacios y aprovechar las oportunidades para marcar."],
-        ["¿Qué significa para ti marcar goles con TEA United?", "Es una alegría poder ayudar al equipo y aportar al resultado."],
-        ["¿Cuál es tu meta personal para la próxima temporada?", "Seguir mejorando mi rendimiento y marcar más goles."]
+    ["¿Cómo te has sentido jugando en TEA United desde que comenzó el equipo?", "Desde que empezamos a jugar en el equipo, me he sentido muy bien con mis amigos. Suelo arruinarla en momentos importantes, pero aun así sigo intentando salir adelante y ayudar al equipo durante los partidos."],
+    ["¿Qué significa para ti ser uno de los goleadores del equipo?", "Significa ser uno de los pilares del equipo, porque nosotros somos quienes marcamos los goles para ganar los partidos. Pero eso no significa que el resto del equipo no haga nada: todos son jugadores maravillosos, menos el portero (Miguel)."],
+    ["Quedaste segundo lugar en la tabla de la Bota de oro de 2026. ¿Qué opinas de ese logro?", "Es un logro increíble que conseguí gracias a mi esfuerzo, a pesar de tener una pésima puntería. Aunque ese logro no se compara con lo que estamos creando aquí."],
+    ["¿Cuál ha sido el gol más especial que has marcado con TEA United?", "El gol más increíble que he marcado fue uno que llegó gracias a un pase de mi compañero Andrés Rojas. A pesar de tener varios jugadores defendiendo, el balón terminó entrando al arco y marqué un punto."],
+    ["¿Qué crees que te diferencia de los otros delanteros del equipo?", "Que no importa dónde esté la pelota, voy a intentar conseguirla para marcar un gol, incluso si está a tres metros del suelo. Pero aun así, suelo fallar bastante."],
+    ["¿Qué es lo que más te cuesta cuando juegas contra una defensa complicada?", "Concentrarme en marcar. Cuando me encuentro con una defensa complicada, suelo ponerme muy nervioso y termino fallando o perdiendo la posesión del balón."],
+    ["¿Cómo es tu relación futbolística con Felipe Martínez?", "Considero a Felipe Martínez un amigo muy cercano. Aunque a veces nuestra comunicación no es mucha, es un buen delantero y hace buenas jugadas."],
+    ["¿Qué aspecto de tu juego te gustaría mejorar?", "Me gustaría mejorar mi puntería porque, como mencioné anteriormente, suelo fallar bastante."],
+    ["¿Qué objetivo personal tienes para la próxima temporada?", "Ganar el Premio Franco a cualquier coste, a menos que eso implique quitarle el balón o las oportunidades de gol a mis compañeros."],
+    ["¿Qué mensaje le dejarías a los hinchas de TEA United?", "Sigan luchando por lo que quieren. Aquellos que se rinden son quienes no perseveraron ante las dificultades. Los únicos que les ponen límites son ustedes mismos. ¡Vayan más allá!"]
+]
     ],
     miguel: [
         ["¿Cómo ha sido tu experiencia defendiendo el arco de TEA United?", "Bastante positiva. Este equipo es la principal razón por la que quise practicar este deporte."],
