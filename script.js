@@ -4,36 +4,36 @@
 const jugadores = {
     felipe: {
         nombre: "FELIPE MARTÍNEZ",
-        posicion: "JUGADOR",
-        descripcion: "Ganador del The Best de TEA United, máximo goleador del año con 14 tantos y ganador del Premio Franco al mejor gol de la temporada.",
+        posicion: "DELANTERO",
+        descripcion: "Jugador polivalente, vigente ganador del premio The Best de TEA United 2026",
         foto: "felipe.jpg",
         instagram: "https://www.instagram.com/p1pe_mvrtinez?knvt=MXM3M2R0dTUxZzJscA=="
     },
     andres: {
         nombre: "ANDRÉS ROJAS",
-        posicion: "JUGADOR",
-        descripcion: "Aporta en labores defensivas, despejes y asistencias para el equipo.",
+        posicion: "DEFENSA",
+        descripcion: "Jugador que de desempeña como defensa cumpliendo sus labores de despejes y asistencias para el equipo.",
         foto: "andres.jpg",
         instagram: "https://www.instagram.com/panic.4tt4ck?gwpx=ZWg0eWIxNndmNXMz"
     },
     franco: {
         nombre: "FRANCO ARTEAGA",
-        posicion: "JUGADOR",
-        descripcion: "Segundo máximo goleador del equipo en el año, con 7 goles.",
+        posicion: "DELANTERO",
+        descripcion: "Jugador que se desempeña en el puesto de delantero, segundo maximo goleador del club",
         foto: "franco.jpg",
         instagram: "https://www.instagram.com/thornfulwonder?cnvx=MXdlMTZ2ZHBjdGZnYQ=="
     },
     miguel: {
         nombre: "MIGUEL ALFARO",
         posicion: "PORTERO",
-        descripcion: "Guardameta de TEA United.",
+        descripcion: "Jugador promesa que se desempeña en el puesto de Portero",
         foto: "miguel.jpg",
         instagram: "https://www.instagram.com/malf0ox_35?knvt=bHlwdGM4c3Y4ZzBt"
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
-        posicion: "JUGADOR",
-        descripcion: "Jugador de TEA United.",
+        posicion: "MEDIOCAMPISTA",
+        descripcion: "Jugador de TEA United y fan de Manchester United",
         foto: "lukas.jpg",
         instagram: ""
     }
@@ -50,9 +50,9 @@ const entrevistas = {
         ["¿Crees que el equipo depende demasiado de tus goles?", "No tanto, la verdad, depende de la confianza que tengamos en cada partido para intentar sacar ventaja"],
         ["¿Qué haces para mantener tu nivel goleador?", "Entreno varias veces a la semana y prácticamente todos los días respiro fútbol, no hay ningún día que no haga algo que tenga que ver con este lindo deporte"],
         ["¿Quién es el compañero que mejor te entiende dentro de la cancha?", "La verdad no hay ninguno en específico, todos somos un equipo, eso nos hace valer dentro de la cancha ya que nos conocemos entre todos"],
-        ["¿Te consideras el líder futbolístico del equipo?", "La verdad puede que hayan momentos en los que motive y intente buscar más jugadas a gol pero eso no me da el brazalete"],
+        ["¿Te consideras el líder futbolístico del equipo?", "La verdad de momento no siento que tengamos un lider que mueva al equipo, somos todos unidos y eso es lo importante"],
         ["¿Qué opinas de los delanteros que compiten contigo por un puesto?", "Que son gays (Franco)"],
-        ["¿Cuál es tu próximo objetivo personal con TEA United?", "Me gustaría motivar a los chicos a abandonar el deporte y ayudarlos a ganar en cada partido."],
+        ["¿Cuál es tu próximo objetivo personal con TEA United?", "Me gustaría motivar a los chicos a no abandonar el deporte y ayudarlos a ganar en cada partido."],
         ["¿Qué momento vivido con TEA United guardarías como uno de tus mejores recuerdos, independientemente del resultado?", "En el momento en el que jugamos nuestro primer partido, que aun que perdimos, ese fue el inicio de algo muy lindo"],
         ["Si tuvieras que definir a TEA United en una sola frase, ¿cuál sería y por qué?", "Diría DIVERSIÓN ya que la mayoría de los partidos siempre va a haber una vez en la que vamos a reirnos y/o celebrar de forma divertida"]
     ],
@@ -63,7 +63,7 @@ const entrevistas = {
     ],
     franco: [
         ["¿Cómo te has sentido jugando en TEA United desde que comenzó el equipo?", "Desde que empezamos a jugar en el equipo, me he sentido muy bien con mis amigos. Suelo arruinarla en momentos importantes, pero aun así sigo intentando salir adelante y ayudar al equipo durante los partidos."],
-        ["¿Qué significa para ti ser uno de los goleadores del equipo?", "Significa ser uno de los pilares del equipo, porque nosotros somos quienes marcamos los goles para ganar los partidos. Pero eso no significa que el resto del equipo no haga nada: todos son jugadores maravillosos, menos el portero."],
+        ["¿Qué significa para ti ser uno de los goleadores del equipo?", "Significa ser uno de los pilares del equipo, porque nosotros somos quienes marcamos los goles para ganar los partidos. Pero eso no significa que el resto del equipo no haga nada: todos son jugadores maravillosos, menos el portero (Miguel)."],
         ["Ganaste la Bota de Oro con 7 goles como segundo máximo goleador. ¿Qué opinas de ese logro?", "Es un logro increíble que conseguí gracias a mi esfuerzo, a pesar de tener una pésima puntería. Aunque ese logro no se compara con lo que estamos creando aquí."],
         ["¿Cuál ha sido el gol más especial que has marcado con TEA United?", "El gol más increíble que he marcado fue uno que llegó gracias a un pase de mi compañero Andrés Rojas. A pesar de tener varios jugadores defendiendo, el balón terminó entrando al arco y marqué un punto."],
         ["¿Qué crees que te diferencia de los otros delanteros del equipo?", "Que no importa dónde esté la pelota, voy a intentar conseguirla para marcar un gol, incluso si está a tres metros del suelo. Pero aun así, suelo fallar bastante."],
