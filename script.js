@@ -4,22 +4,22 @@
 const jugadores = {
     felipe: {
         nombre: "FELIPE MARTÍNEZ",
-        posicion: "JUGADOR",
-        descripcion: "Ganador del The Best de TEA United, máximo goleador del año con 14 tantos y ganador del Premio Franco al mejor gol de la temporada.",
+        posicion: "DELANTERO",
+        descripcion: "Jugador polivalente y vigente ganador del The Best de TEA United 2026",
         foto: "felipe.jpg",
         instagram: "https://www.instagram.com/p1pe_mvrtinez?knvt=MXM3M2R0dTUxZzJscA=="
     },
     andres: {
         nombre: "ANDRÉS ROJAS",
-        posicion: "JUGADOR",
-        descripcion: "Aporta en labores defensivas, despejes y asistencias para el equipo.",
+        posicion: "DEFENSA",
+        descripcion: "Jugador defensivo que aporta en labores como despejes y asistencias para el equipo.",
         foto: "andres.jpg",
         instagram: "https://www.instagram.com/panic.4tt4ck?gwpx=ZWg0eWIxNndmNXMz"
     },
     franco: {
         nombre: "FRANCO ARTEAGA",
-        posicion: "JUGADOR",
-        descripcion: "Segundo máximo goleador del equipo en el año, con 7 goles.",
+        posicion: "DELANTERO",
+        descripcion: "Jugador egundo máximo goleador del equipo en el año 2026, con 7 goles.",
         foto: "franco.jpg",
         instagram: "https://www.instagram.com/thornfulwonder?cnvx=MXdlMTZ2ZHBjdGZnYQ=="
     },
@@ -32,7 +32,7 @@ const jugadores = {
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
-        posicion: "JUGADOR",
+        posicion: "MEDIOCAMPISTA",
         descripcion: "Jugador de TEA United.",
         foto: "lukas.jpg",
         instagram: ""
@@ -52,7 +52,7 @@ const entrevistas = {
         ["¿Quién es el compañero que mejor te entiende dentro de la cancha?", "La verdad no hay ninguno en específico, todos somos un equipo, eso nos hace valer dentro de la cancha ya que nos conocemos entre todos"],
         ["¿Te consideras el líder futbolístico del equipo?", "La verdad puede que hayan momentos en los que motive y intente buscar más jugadas a gol pero eso no me da el brazalete"],
         ["¿Qué opinas de los delanteros que compiten contigo por un puesto?", "Que son gays (Franco)"],
-        ["¿Cuál es tu próximo objetivo personal con TEA United?", "Me gustaría motivar a los chicos a abandonar el deporte y ayudarlos a ganar en cada partido."]
+        ["¿Cuál es tu próximo objetivo personal con TEA United?", "Me gustaría motivar a los chicos a no abandonar el deporte y ayudarlos a ganar en cada partido."]
     ],
     andres: [
         ["¿Qué es lo que más aportas al equipo?", "Intento aportar compromiso, esfuerzo y ayudar al equipo tanto en defensa como en ataque."],
