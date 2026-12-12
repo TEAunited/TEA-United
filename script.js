@@ -173,72 +173,55 @@ document.addEventListener("keydown", function(event) {
 
 
 /* =========================================================
-   NAVEGACIÓN POR RUEDA · UNA SECCIÓN VISIBLE A LA VEZ
+   NAVEGACIÓN SUPERIOR
+   Todas las secciones permanecen visibles; cada opción desplaza
+   suavemente hasta su apartado correspondiente.
 ========================================================= */
-(function iniciarNavegacionRueda() {
-    const secciones = [
-        { id: "inicio", nombre: "INICIO" },
-        { id: "historia", nombre: "HISTORIA" },
-        { id: "jugadores", nombre: "PLANTEL" },
-        { id: "usuarios-destacados", nombre: "DESTACADOS" },
-        { id: "partidos", nombre: "PARTIDOS" },
-        { id: "noticias", nombre: "NOTICIAS" },
-        { id: "vitrina", nombre: "VITRINA" },
-        { id: "entrevistas", nombre: "ENTREVISTAS" },
-        { id: "colaboradores", nombre: "COLABORADORES" },
-        { id: "tienda", nombre: "TIENDA" }
-    ];
-    const paneles = secciones.map(item => document.getElementById(item.id));
-    if (paneles.some(panel => !panel)) return;
+(function iniciarNavegacion() {
+    const enlaces = [...document.querySelectorAll("header nav a[href^='#']")];
+    const secciones = enlaces
+        .map(enlace => document.querySelector(enlace.getAttribute("href")))
+        .filter(Boolean);
 
-    let actual = 0;
-    const opciones = document.querySelectorAll(".wheel-option");
-    const contador = document.getElementById("wheelCounter");
-    const progreso = document.getElementById("wheelProgress");
+    if (!enlaces.length || !secciones.length) return;
 
-    paneles.forEach(panel => panel.classList.add("app-panel"));
-
-    function mostrar(indice) {
-        actual = (indice + secciones.length) % secciones.length;
-        paneles.forEach((panel, i) => {
-            panel.hidden = i !== actual;
-            panel.setAttribute("aria-hidden", i !== actual ? "true" : "false");
+    enlaces.forEach(enlace => {
+        enlace.addEventListener("click", evento => {
+            const destino = document.querySelector(enlace.getAttribute("href"));
+            if (!destino) return;
+            evento.preventDefault();
+            destino.scrollIntoView({ behavior: "smooth", block: "start" });
+            history.replaceState(null, "", enlace.getAttribute("href"));
         });
-        opciones.forEach(boton => {
-            const offset = Number(boton.dataset.offset);
-            const item = secciones[(actual + offset + secciones.length) % secciones.length];
-            boton.textContent = item.nombre;
-            boton.setAttribute("aria-label", "Ir a " + item.nombre.toLowerCase());
-            boton.classList.toggle("active-option", offset === 0);
-            boton.classList.toggle("side-option", offset !== 0);
-            boton.onclick = () => mostrar(actual + offset);
+    });
+
+    const activar = id => {
+        enlaces.forEach(enlace => {
+            const activo = enlace.getAttribute("href") === "#" + id;
+            enlace.classList.toggle("active", activo);
+            if (activo) enlace.setAttribute("aria-current", "location");
+            else enlace.removeAttribute("aria-current");
         });
-        contador.textContent = String(actual + 1).padStart(2, "0") + " / " + String(secciones.length).padStart(2, "0");
-        progreso.style.width = ((actual + 1) / secciones.length * 100) + "%";
-        history.replaceState(null, "", "#" + secciones[actual].id);
-        window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    if ("IntersectionObserver" in window) {
+        const observador = new IntersectionObserver(entradas => {
+            const visibles = entradas
+                .filter(entrada => entrada.isIntersecting)
+                .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+            if (visibles[0]) activar(visibles[0].target.id);
+        }, {
+            rootMargin: "-24% 0px -58% 0px",
+            threshold: [0, .15, .35, .6]
+        });
+        secciones.forEach(seccion => observador.observe(seccion));
     }
 
-    document.getElementById("wheelPrev").addEventListener("click", () => mostrar(actual - 1));
-    document.getElementById("wheelNext").addEventListener("click", () => mostrar(actual + 1));
-    document.querySelectorAll("[data-go]").forEach(boton => {
-        boton.addEventListener("click", () => mostrar(secciones.findIndex(item => item.id === boton.dataset.go)));
-    });
-    document.querySelectorAll('a[href^="#"]').forEach(enlace => {
-        enlace.addEventListener("click", evento => {
-            const destino = enlace.getAttribute("href").slice(1);
-            const indice = secciones.findIndex(item => item.id === destino);
-            if (indice >= 0) {
-                evento.preventDefault();
-                mostrar(indice);
-            }
-        });
-    });
-    document.addEventListener("keydown", evento => {
-        if (document.querySelector(".jugador-modal.activo")) return;
-        if (evento.key === "ArrowRight") mostrar(actual + 1);
-        if (evento.key === "ArrowLeft") mostrar(actual - 1);
-    });
-    const inicial = secciones.findIndex(item => item.id === location.hash.slice(1));
-    mostrar(inicial >= 0 ? inicial : 0);
+    const inicial = location.hash && document.querySelector(location.hash);
+    if (inicial) {
+        setTimeout(() => inicial.scrollIntoView({ behavior: "auto", block: "start" }), 80);
+        activar(inicial.id);
+    } else {
+        activar("inicio");
+    }
 })();

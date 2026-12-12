@@ -12,24 +12,26 @@
 
 <body>
 
-<header class="site-header">
-    <a class="logo" href="#inicio" aria-label="TEA United - Inicio">TEA UNITED</a>
-    <span class="header-tag">SITIO OFICIAL · 2026</span>
-</header>
+<header>
 
-<div class="section-wheel" aria-label="Navegación por secciones">
-    <div class="wheel-heading"><span>EXPLORAR EL CLUB</span><span class="wheel-counter" id="wheelCounter">01 / 10</span></div>
-    <div class="wheel-control">
-        <button class="wheel-arrow" id="wheelPrev" type="button" aria-label="Sección anterior">‹</button>
-        <div class="wheel-options" id="wheelOptions" aria-live="polite">
-            <button class="wheel-option side-option" type="button" data-offset="-1"></button>
-            <button class="wheel-option active-option" type="button" data-offset="0"></button>
-            <button class="wheel-option side-option" type="button" data-offset="1"></button>
-        </div>
-        <button class="wheel-arrow" id="wheelNext" type="button" aria-label="Sección siguiente">›</button>
-    </div>
-    <div class="wheel-progress"><span id="wheelProgress"></span></div>
-</div>
+    <a class="logo" href="#inicio" aria-label="TEA United - Inicio">
+        <span>TEA UNITED</span>
+    </a>
+
+    <nav class="club-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#noticias">Actualidad</a>
+        <a href="#partidos">Partidos</a>
+        <a href="#jugadores">Plantel</a>
+        <a href="#usuarios-destacados">Destacados</a>
+        <a href="#vitrina">Vitrina</a>
+        <a href="#historia">Club</a>
+        <a href="#entrevistas">Entrevistas</a>
+        <a href="#colaboradores">Colaboradores</a>
+        <a href="#tienda">Tienda</a>
+    </nav>
+
+</header>
 
 
 <main>
@@ -47,8 +49,8 @@
             <h1>TEA<br><span>UNITED</span></h1>
             <p class="hero-text">Más que un club, una discapacidad.</p>
             <div class="hero-actions">
-                <button type="button" class="button" data-go="jugadores">CONOCER AL PLANTEL <span>↗</span></button>
-                <button type="button" class="hero-link" data-go="historia">DESCUBRIR EL CLUB</button>
+                <a href="#jugadores" class="button">CONOCER AL PLANTEL <span>↗</span></a>
+                <a href="#historia" class="hero-link">DESCUBRIR EL CLUB</a>
             </div>
         </div>
         <div class="hero-index"><span>01</span><i></i><span>TEA UNITED</span></div>
@@ -112,7 +114,7 @@
             <div class="player-card" data-player="miguel" onclick="abrirJugador('miguel')">
                 <img class="player-photo" src="miguel.jpg" alt="Foto de Miguel" loading="eager">
                 
-                <div class="player-info"><span class="position">JUGADOR</span><h3>MIGUEL ALFARO</h3></div>
+                <div class="player-info"><span class="position">PORTERO</span><h3>MIGUEL ALFARO</h3></div>
             </div>
 
             <div class="player-card" data-player="lukas" onclick="abrirJugador('lukas')">
