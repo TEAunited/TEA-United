@@ -4,35 +4,35 @@
 const jugadores = {
     felipe: {
         nombre: "FELIPE MARTÍNEZ",
-        posicion: "JUGADOR",
-        descripcion: "Ganador del The Best de TEA United, máximo goleador del año con 14 tantos y ganador del Premio Franco al mejor gol de la temporada.",
+        posicion: "COARSE SALT",
+        descripcion: "Jugador polivalente, vigente ganador del The Best de TEA United 2026",
         foto: "felipe.jpg",
         instagram: "https://www.instagram.com/p1pe_mvrtinez?knvt=MXM3M2R0dTUxZzJscA=="
     },
     andres: {
         nombre: "ANDRÉS ROJAS",
-        posicion: "JUGADOR",
+        posicion: "CACA'",
         descripcion: "Aporta en labores defensivas, despejes y asistencias para el equipo.",
         foto: "andres.jpg",
         instagram: "https://www.instagram.com/panic.4tt4ck?gwpx=ZWg0eWIxNndmNXMz"
     },
     franco: {
         nombre: "FRANCO ARTEAGA",
-        posicion: "JUGADOR",
-        descripcion: "Segundo máximo goleador del equipo en el año, con 7 goles.",
+        posicion: "BROCCOLI",
+        descripcion: "Segundo máximo goleador del equipo en el año 2026, con 7 goles.",
         foto: "franco.jpg",
         instagram: "https://www.instagram.com/thornfulwonder?cnvx=MXdlMTZ2ZHBjdGZnYQ=="
     },
     miguel: {
         nombre: "MIGUEL ALFARO",
-        posicion: "PORTERO",
-        descripcion: "Guardameta de TEA United.",
+        posicion: "CRISTAL",
+        descripcion: "Arquero promesa del equipo.",
         foto: "miguel.jpg",
         instagram: "https://www.instagram.com/malf0ox_35?knvt=bHlwdGM4c3Y4ZzBt"
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
-        posicion: "JUGADOR",
+        posicion: "TV WITHOUT CONTROL",
         descripcion: "Jugador de TEA United.",
         foto: "lukas.jpg",
         instagram: ""
@@ -46,14 +46,14 @@ const jugadores = {
 const entrevistas = {
     felipe: [
         ["¿Qué se siente ser considerado el mejor jugador de TEA United? (Premio The Best 2026)", "La verdad es increíble, se demostró en cada partido, pero esto es gracias a mis compañeros por intentar demostrar que podemos competir"],
-        ["¿Cuál de todos tus goles consideras el más importante?", "En el que probé tirar desde lejos y rozó el poste, ya que nos dió chance y confianza para jugar y dar el máximo"],
+        ["¿Cuál de todos tus goles consideras el más importante?", "En el que remontamos un 3-0, ya que nos dió chance y confianza para jugar y dar el máximo"],
         ["¿Crees que el equipo depende demasiado de tus goles?", "No tanto, la verdad, depende de la confianza que tengamos en cada partido para intentar sacar ventaja"],
         ["¿Qué haces para mantener tu nivel goleador?", "Entreno varias veces a la semana y prácticamente todos los días respiro fútbol, no hay ningún día que no haga algo que tenga que ver con este lindo deporte"],
         ["¿Quién es el compañero que mejor te entiende dentro de la cancha?", "La verdad no hay ninguno en específico, todos somos un equipo, eso nos hace valer dentro de la cancha ya que nos conocemos entre todos"],
-        ["¿Te consideras el líder futbolístico del equipo?", "La verdad puede que hayan momentos en los que motive y intente buscar más jugadas a gol pero eso no me da el brazalete"],
+        ["¿Te consideras el líder futbolístico del equipo?", "La verdad no siento que haya un lider ya que todos nos entendemos y sabemos lo que tenemos que hacer"],
         ["¿Qué opinas de los delanteros que compiten contigo por un puesto?", "Que son gays (Franco)"],
-        ["¿Cuál es tu próximo objetivo personal con TEA United?", "Me gustaría motivar a los chicos a abandonar el deporte y ayudarlos a ganar en cada partido."],
-        ["¿Qué momento vivido con TEA United guardarías como uno de tus mejores recuerdos, independientemente del resultado?", "En el momento en el que jugamos nuestro primer partido, que aun que perdimos, ese fue el inicio de algo muy lindo"],
+        ["¿Cuál es tu próximo objetivo personal con TEA United?", "Me gustaría motivar a los chicos a no abandonar el deporte y ayudarlos a ganar en cada partido."],
+        ["¿Qué momento vivido con TEA United guardarías como uno de tus mejores recuerdos, independientemente del resultado?", "En el momento en el que jugamos nuestro primer partido, que aun que perdimos, ese fue el inicio de lo que estamos construyendo"],
         ["Si tuvieras que definir a TEA United en una sola frase, ¿cuál sería y por qué?", "Diría DIVERSIÓN ya que la mayoría de los partidos siempre va a haber una vez en la que vamos a reirnos y/o celebrar de forma divertida"]
     ],
     andres: [
@@ -63,7 +63,7 @@ const entrevistas = {
     ],
     franco: [
         ["¿Cómo te has sentido jugando en TEA United desde que comenzó el equipo?", "Desde que empezamos a jugar en el equipo, me he sentido muy bien con mis amigos. Suelo arruinarla en momentos importantes, pero aun así sigo intentando salir adelante y ayudar al equipo durante los partidos."],
-        ["¿Qué significa para ti ser uno de los goleadores del equipo?", "Significa ser uno de los pilares del equipo, porque nosotros somos quienes marcamos los goles para ganar los partidos. Pero eso no significa que el resto del equipo no haga nada: todos son jugadores maravillosos, menos el portero."],
+        ["¿Qué significa para ti ser uno de los goleadores del equipo?", "Significa ser uno de los pilares del equipo, porque nosotros somos quienes marcamos los goles para ganar los partidos. Pero eso no significa que el resto del equipo no haga nada: todos son jugadores maravillosos, menos el portero (Miguel)."],
         ["Ganaste la Bota de Oro con 7 goles como segundo máximo goleador. ¿Qué opinas de ese logro?", "Es un logro increíble que conseguí gracias a mi esfuerzo, a pesar de tener una pésima puntería. Aunque ese logro no se compara con lo que estamos creando aquí."],
         ["¿Cuál ha sido el gol más especial que has marcado con TEA United?", "El gol más increíble que he marcado fue uno que llegó gracias a un pase de mi compañero Andrés Rojas. A pesar de tener varios jugadores defendiendo, el balón terminó entrando al arco y marqué un punto."],
         ["¿Qué crees que te diferencia de los otros delanteros del equipo?", "Que no importa dónde esté la pelota, voy a intentar conseguirla para marcar un gol, incluso si está a tres metros del suelo. Pero aun así, suelo fallar bastante."],
