@@ -410,3 +410,53 @@ footer p { color:#a99a94; font-size:11px; }
     .club-identidad strong { font-size:14px; }
     .club-escudo { flex-basis:39px; width:39px; height:39px; }
 }
+
+
+/* Noticias dinámicas: destacada + carrusel de titulares */
+.noticias-carrusel { width:min(100%,1120px); margin:0 auto; }
+.noticias-destacada { min-height:260px; padding:clamp(25px,5vw,48px); display:flex; flex-direction:column; justify-content:flex-end; border:1px solid rgba(228,189,99,.35); border-radius:8px; background:linear-gradient(115deg,rgba(26,5,11,.96),rgba(75,16,29,.86)),radial-gradient(circle at 85% 15%,rgba(228,189,99,.2),transparent 40%); box-shadow:var(--shadow); cursor:pointer; transition:border-color .2s,transform .2s; }
+.noticias-destacada:hover { border-color:var(--gold); transform:translateY(-2px); }
+.noticia-destacada-tipo { color:var(--gold); font-size:10px; font-weight:900; letter-spacing:.16em; }
+.noticias-destacada h3 { max-width:780px; margin:12px 0; color:#fff; font:clamp(25px,4vw,39px)/1.12 Georgia,serif; }
+.noticias-destacada p { max-width:720px; color:#d4c8c2; font-size:13px; line-height:1.8; }
+.noticia-leer { margin-top:19px; color:var(--gold); font-size:9px; font-weight:900; letter-spacing:.14em; }
+.noticias-controles { display:flex; align-items:center; justify-content:center; gap:20px; margin:15px 0 20px; color:#bbaea6; font-size:10px; letter-spacing:.12em; }
+.noticia-flecha { width:36px; height:36px; border:1px solid var(--line); border-radius:50%; color:var(--gold); background:rgba(255,255,255,.04); cursor:pointer; }
+.noticia-flecha:hover { border-color:var(--gold); background:rgba(228,189,99,.1); }
+.noticias-secundarias { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.noticia-mini { min-height:145px; padding:18px; text-align:left; border:1px solid var(--line); border-radius:6px; background:rgba(255,255,255,.035); color:var(--cream); cursor:pointer; }
+.noticia-mini:hover,.noticia-mini.activa { border-color:rgba(228,189,99,.6); background:rgba(228,189,99,.07); }
+.noticia-mini strong { display:block; margin:8px 0; color:#fff; font:16px/1.3 Georgia,serif; }
+.noticia-mini small { color:#bcaea7; font-size:9px; }
+.noticia-modal-contenido,.premio-modal-contenido { position:relative; width:min(100%,760px); max-height:85svh; overflow:auto; padding:clamp(28px,5vw,48px); border:1px solid rgba(228,189,99,.32); border-radius:8px; background:#260810; box-shadow:var(--shadow); }
+.noticia-modal-contenido h2,.premio-modal-contenido h2 { margin:14px 45px 16px 0; color:#fff; font:clamp(25px,5vw,38px)/1.15 Georgia,serif; }
+.noticia-modal-fecha { display:block; margin-top:9px; color:#a99b8f; font-size:10px; letter-spacing:.12em; }
+.noticia-modal-contenido p,.premio-modal-contenido p { color:#d1c4be; font-size:14px; line-height:1.9; }
+.premio-modal-ganador { margin-bottom:12px; color:var(--gold)!important; font-size:18px!important; font-weight:800; }
+.premio-modal-contenido small { display:block; margin-top:17px; color:#bcaea7; font-size:11px; }
+/* Vitrina cronológica */
+.vitrina-layout { width:min(100%,1120px); margin:0 auto; display:grid; grid-template-columns:minmax(0,1fr) 230px; align-items:start; gap:22px; }
+.vitrina-temporada { border:1px solid rgba(228,189,99,.3); border-radius:8px; background:rgba(255,255,255,.025); overflow:hidden; }
+.vitrina-temporada summary { display:flex; align-items:center; gap:18px; padding:21px 24px; cursor:pointer; list-style:none; background:rgba(228,189,99,.07); }
+.vitrina-temporada summary::-webkit-details-marker { display:none; }
+.vitrina-temporada summary:after { content:'+'; margin-left:auto; color:var(--gold); font-size:24px; }
+.vitrina-temporada[open] summary:after { content:'−'; }
+.vitrina-temporada summary span { color:var(--gold); font:32px Georgia,serif; }
+.vitrina-temporada summary small { color:#c7b9b5; font-size:9px; font-weight:800; letter-spacing:.12em; }
+.vitrina-premios { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; padding:16px; }
+.vitrina-premio { min-height:220px; padding:22px 18px; display:flex; flex-direction:column; align-items:flex-start; text-align:left; border:1px solid var(--line); border-radius:6px; color:var(--cream); background:rgba(255,255,255,.035); cursor:pointer; transition:.2s; }
+.vitrina-premio:hover { transform:translateY(-3px); border-color:var(--gold); background:rgba(228,189,99,.07); }
+.vitrina-premio-principal { background:linear-gradient(145deg,rgba(228,189,99,.14),rgba(255,255,255,.025)); }
+.vitrina-premio .vitrina-emblema { margin:0 0 8px; }
+.vitrina-premio .vitrina-kind { margin-bottom:7px; }
+.vitrina-premio strong { color:#fff; font:20px/1.2 Georgia,serif; }
+.vitrina-ganador { margin-top:10px; color:var(--gold-soft); font-size:13px; font-weight:800; }
+.vitrina-premio small { margin-top:5px; color:#a99b8f; font-size:10px; }
+.vitrina-ver { margin-top:auto; padding-top:17px; color:var(--gold); font-size:8px; font-weight:900; letter-spacing:.13em; }
+.record-historico { position:sticky; top:calc(var(--header-height) + 18px); padding:20px 17px; border:1px solid rgba(228,189,99,.32); border-radius:7px; background:linear-gradient(155deg,rgba(228,189,99,.12),rgba(255,255,255,.025)); text-align:center; }
+.record-historico span,.record-historico small { display:block; color:#bcaea7; font-size:8px; font-weight:900; letter-spacing:.12em; }
+.record-historico strong { display:block; margin:3px 0; color:var(--gold); font:64px/.98 Georgia,serif; }
+.record-historico b { display:block; color:#fff; font-size:11px; letter-spacing:.06em; }
+.record-historico small { margin-top:7px; color:var(--gold-soft); font-size:7px; }
+@media(max-width:800px) { .vitrina-layout { grid-template-columns:1fr; } .record-historico { position:static; justify-self:end; width:min(100%,220px); } }
+@media(max-width:600px) { .noticias-secundarias { grid-template-columns:1fr; } .noticia-mini { min-height:auto; } .vitrina-premios { grid-template-columns:1fr; padding:11px; } .vitrina-premio { min-height:190px; } .vitrina-temporada summary { padding:17px; gap:10px; } .vitrina-temporada summary span { font-size:27px; } .vitrina-temporada summary small { font-size:7px; } }

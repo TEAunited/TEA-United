@@ -40,7 +40,7 @@ const jugadores = {
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
-        posicion: "STOLEN TV",
+        posicion: "TV WITHOUT CONTROL",
         descripcion: "Jugador de TEA United.",
         foto: "lukas.jpg",
         instagram: "",
@@ -174,16 +174,86 @@ function cerrarEntrevista() {
 }
 
 /* =========================================================
+   NOTICIAS DINÁMICAS DEL CLUB
+   Los textos corresponden a las noticias ya publicadas en la web.
+========================================================= */
+const noticiasClub = [
+    { categoria:"INSTITUCIONAL", titulo:"JUANJO ASUME LA PRESIDENCIA DE TEA UNITED", resumen:"Juan José (Juanjo) asume oficialmente la presidencia de TEA United. Comienza una nueva etapa de trabajo y compromiso con el club.", fecha:"TEMPORADA 2026" },
+    { categoria:"DISCIPLINA", titulo:"VARIAS PELEAS EN LOS VESTUARIOS SACUDEN AL CLUB", resumen:"Se registraron varios enfrentamientos en los vestuarios de TEA United. Una situación que genera preocupación y deja al grupo con el desafío de recuperar la convivencia.", fecha:"TEMPORADA 2026" },
+    { categoria:"PREMIOS · THE BEST", titulo:"FELIPE SE QUEDA CON EL THE BEST DE TEA UNITED", resumen:"Felipe fue elegido como el mejor jugador del equipo durante el año y se llevó el premio The Best de TEA United.", fecha:"TEMPORADA 2026" },
+    { categoria:"PREMIOS · PREMIO FRANCO", titulo:"FELIPE GANA EL PREMIO FRANCO AL MEJOR GOL DEL AÑO", resumen:"El gol de Felipe fue elegido como el mejor de la temporada y recibió el Premio Franco, reconocimiento equivalente al Puskás.", fecha:"TEMPORADA 2026" },
+    { categoria:"INSÓLITO", titulo:"¡ARTEAGA SE QUEDA A MILÍMETROS DE LA GLORIA!", resumen:"Franco Arteaga estuvo cerca de marcar un gol decisivo, pero el balón terminó impactando en el poste.", fecha:"TEMPORADA 2026" },
+    { categoria:"POLÉMICA", titulo:"¡FELIPE MARTÍNEZ CONFIESA UNA INSÓLITA CONFUSIÓN: «NO SABÍA QUE ERAN TRAVESTIS»", resumen:"El delantero de TEA United sorprendió con una inesperada declaración al recordar un episodio de su vida personal. Según sus propias palabras, no se habría dado cuenta de la situación hasta después,", fecha:"TEMPORADA 2026" },
+    { categoria:"DEUDAS", titulo:"¡JUANJO PASA LA CUENTA! MIGUEL DEBERÁ PAGAR 25.000 CLP", resumen:"El presidente Juan José (Juanjo) habría exigido al portero Miguel Alfaro saldar una deuda pendiente.", fecha:"TEMPORADA 2026" }
+];
+let noticiaActual = 0;
+function renderNoticias() {
+    const destacada = document.getElementById("noticiaDestacada");
+    const secundarias = document.getElementById("noticiasSecundarias");
+    if (!destacada || !secundarias) return;
+    const n = noticiasClub[noticiaActual];
+    destacada.innerHTML = `<span class="noticia-destacada-tipo">${n.categoria} · ${n.fecha}</span><h3>${n.titulo}</h3><p>${n.resumen}</p><span class="noticia-leer">LEER NOTICIA COMPLETA ↗</span>`;
+    destacada.onclick = () => abrirNoticia(noticiaActual);
+    destacada.setAttribute("role", "button"); destacada.setAttribute("tabindex", "0");
+    destacada.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrirNoticia(noticiaActual); } };
+    document.getElementById("noticiaContador").textContent = `${String(noticiaActual+1).padStart(2,"0")} / ${String(noticiasClub.length).padStart(2,"0")}`;
+    secundarias.replaceChildren();
+    noticiasClub.forEach((item, index) => {
+        if (index === noticiaActual) return;
+        const button = document.createElement("button"); button.type="button"; button.className="noticia-mini";
+        button.innerHTML = `<small>${item.categoria}</small><strong>${item.titulo}</strong><small>${item.fecha} · VER NOTICIA ↗</small>`;
+        button.addEventListener("click", () => { noticiaActual=index; renderNoticias(); });
+        secundarias.appendChild(button);
+    });
+}
+function abrirNoticia(index) {
+    const n=noticiasClub[index]; if(!n) return;
+    document.getElementById("noticiaModalCategoria").textContent=n.categoria;
+    document.getElementById("noticiaModalFecha").textContent=n.fecha;
+    document.getElementById("noticiaModalTitulo").textContent=n.titulo;
+    document.getElementById("noticiaModalTexto").textContent=n.resumen;
+    document.getElementById("noticiaModal").classList.add("activo"); document.body.style.overflow="hidden";
+}
+function cerrarNoticia(){ document.getElementById("noticiaModal").classList.remove("activo"); document.body.style.overflow=""; }
+document.getElementById("noticiaAnterior")?.addEventListener("click",()=>{noticiaActual=(noticiaActual-1+noticiasClub.length)%noticiasClub.length;renderNoticias();});
+document.getElementById("noticiaSiguiente")?.addEventListener("click",()=>{noticiaActual=(noticiaActual+1)%noticiasClub.length;renderNoticias();});
+renderNoticias();
+
+/* =========================================================
+   DETALLE DE RECONOCIMIENTOS DE LA VITRINA
+========================================================= */
+const reconocimientos = {
+    thebest:{titulo:"THE BEST 2026",ganador:"Felipe Martínez · Mejor jugador de TEA United",detalle:"Distinción al mejor jugador del club durante la temporada 2026.",segundo:"Segundo lugar: Lukas Benítez."},
+    bota:{titulo:"BOTA DE ORO 2026",ganador:"Felipe Martínez · 14 goles",detalle:"Máximo goleador de la temporada 2026 de TEA United.",segundo:"Segundo lugar: Franco Arteaga · 7 goles."},
+    franco:{titulo:"PREMIO FRANCO 2026",ganador:"Felipe Martínez",detalle:"Reconocimiento al mejor gol de la temporada 2026, el premio equivalente al Puskás de TEA United.",segundo:""},
+    asistidor:{titulo:"MAYOR ASISTIDOR 2026",ganador:"Andrés Rojas · 11 asistencias",detalle:"Jugador con más asistencias durante la temporada 2026.",segundo:"Segundo lugar: Felipe Martínez · 3 asistencias."}
+};
+function abrirPremio(id){
+    const p=reconocimientos[id]; if(!p)return;
+    document.getElementById("premioModalTitulo").textContent=p.titulo;
+    document.getElementById("premioModalGanador").textContent=p.ganador;
+    document.getElementById("premioModalDetalle").textContent=p.detalle;
+    document.getElementById("premioModalSegundo").textContent=p.segundo;
+    document.getElementById("premioModal").classList.add("activo"); document.body.style.overflow="hidden";
+}
+function cerrarPremio(){document.getElementById("premioModal").classList.remove("activo");document.body.style.overflow="";}
+document.querySelectorAll("[data-premio]").forEach(b=>b.addEventListener("click",()=>abrirPremio(b.dataset.premio)));
+
+/* =========================================================
    CIERRE DE MODALES
 ========================================================= */
 document.addEventListener("click", function(event) {
     if (event.target.id === "jugadorModal") cerrarJugador();
     if (event.target.id === "entrevistaModal") cerrarEntrevista();
+    if (event.target.id === "noticiaModal") cerrarNoticia();
+    if (event.target.id === "premioModal") cerrarPremio();
 });
 document.addEventListener("keydown", function(event) {
     if (event.key === "Escape") {
         cerrarJugador();
         cerrarEntrevista();
+        cerrarNoticia();
+        cerrarPremio();
     }
 });
 

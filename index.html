@@ -215,54 +215,15 @@
         </div>
 
 
-        <div class="noticias-grid">
-
-            <article class="noticia-card">
-                <span class="noticia-categoria">INSTITUCIONAL</span>
-                <h3>JUANJO ASUME LA PRESIDENCIA DE TEA UNITED</h3>
-                <p>Juan José (Juanjo) asume oficialmente la presidencia de TEA United. Comienza una nueva etapa de trabajo y compromiso con el club.</p>
-            </article>
-
-            <article class="noticia-card">
-                <span class="noticia-categoria">DISCIPLINA</span>
-                <h3>VARIAS PELEAS EN LOS VESTUARIOS SACUDEN AL CLUB</h3>
-                <p>Se registraron varios enfrentamientos en los vestuarios de TEA United. Una situación que genera preocupación y deja al grupo con el desafío de recuperar la convivencia.</p>
-            </article>
-
-            <article class="noticia-card">
-                <span class="noticia-categoria">PREMIOS · THE BEST</span>
-                <h3>FELIPE SE QUEDA CON EL THE BEST DE TEA UNITED</h3>
-                <p>Felipe fue elegido como el mejor jugador del equipo durante el año y se llevó el premio The Best de TEA United.</p>
-            </article>
-
-            <article class="noticia-card">
-                <span class="noticia-categoria">PREMIOS · PREMIO FRANCO</span>
-                <h3>FELIPE GANA EL PREMIO FRANCO AL MEJOR GOL DEL AÑO</h3>
-                <p>El gol de Felipe fue elegido como el mejor de la temporada y recibió el Premio Franco, reconocimiento equivalente al Puskás.</p>
-            </article>
-
-            <article class="noticia-card">
-                <span class="noticia-categoria">INSÓLITO</span>
-                <h3>¡ARTEAGA SE QUEDA A MILÍMETROS DE LA GLORIA!</h3>
-                <p>Franco Arteaga estuvo cerca de marcar un gol decisivo, pero el balón terminó impactando en el poste.</p>
-            </article>
-
-            <article class="noticia-card">
-                <span class="noticia-categoria">POLÉMICA</span>
-                <h3>¡FELIPE MARTÍNEZ CONFIESA UNA INSÓLITA CONFUSIÓN: «NO SABÍA QUE ERAN TRAVESTIS»</h3>
-                <p>El delantero de TEA United sorprendió con una inesperada declaración al recordar un episodio de su vida personal. Según sus propias palabras, no se habría dado cuenta de la situación hasta después,</p>
-            </article>
-
-            <article class="noticia-card">
-                <span class="noticia-categoria">DEUDAS</span>
-                <h3>¡JUANJO PASA LA CUENTA! MIGUEL DEBERÁ PAGAR 25.000 CLP</h3>
-                <p>El presidente Juan José (Juanjo) habría exigido al portero Miguel Alfaro saldar una deuda pendiente.</p>
-            </article>
-
-
-
+        <div class="noticias-carrusel" aria-label="Noticias de TEA United">
+            <div class="noticias-destacada" id="noticiaDestacada"></div>
+            <div class="noticias-controles">
+                <button type="button" class="noticia-flecha" id="noticiaAnterior" aria-label="Noticia anterior">←</button>
+                <span id="noticiaContador">01 / 07</span>
+                <button type="button" class="noticia-flecha" id="noticiaSiguiente" aria-label="Noticia siguiente">→</button>
+            </div>
+            <div class="noticias-secundarias" id="noticiasSecundarias"></div>
         </div>
-
     </section>
 
 
@@ -279,27 +240,40 @@
             <h2>VITRINA</h2>
             <p>Los primeros reconocimientos de una historia que seguimos construyendo.</p>
         </div>
-        <div class="vitrina-grid">
-            <article class="vitrina-card vitrina-feature">
-                <div class="vitrina-number">01</div><div class="vitrina-emblem">★</div>
-                <span class="vitrina-kind">DISTINCIÓN INDIVIDUAL</span>
-                <h3>THE BEST<br><strong>2026</strong></h3>
-                <p>Felipe Martínez · Mejor jugador de TEA United.</p>
-            </article>
-            <article class="vitrina-card">
-                <div class="vitrina-number">02</div><div class="vitrina-emblem">◎</div>
-                <span class="vitrina-kind">GOLEADOR DEL AÑO</span>
-                <h3>BOTA DE ORO</h3>
-                <p>Felipe Martínez · 14 goles.</p>
-                <span class="vitrina-foot">TEMPORADA 2026</span>
-            </article>
-            <article class="vitrina-card">
-                <div class="vitrina-number">03</div><div class="vitrina-emblem">✦</div>
-                <span class="vitrina-kind">MEJOR GOL DEL AÑO</span>
-                <h3>PREMIO<br>FRANCO</h3>
-                <p>Felipe Martínez · Reconocimiento al mejor gol.</p>
-                <span class="vitrina-foot">TEMPORADA 2026</span>
-            </article>
+        <div class="vitrina-layout">
+            <div class="vitrina-historial">
+                <details class="vitrina-temporada" open>
+                    <summary><span>2026</span><small>PRIMERA TEMPORADA · 4 RECONOCIMIENTOS</small></summary>
+                    <div class="vitrina-premios">
+                        <button class="vitrina-premio vitrina-premio-principal" type="button" data-premio="thebest">
+                            <span class="vitrina-emblema">★</span><span class="vitrina-kind">DISTINCIÓN INDIVIDUAL</span>
+                            <strong>THE BEST 2026</strong><span class="vitrina-ganador">Felipe Martínez</span>
+                            <small>2.º lugar: Lukas Benítez</small><span class="vitrina-ver">VER RECONOCIMIENTO ↗</span>
+                        </button>
+                        <button class="vitrina-premio" type="button" data-premio="bota">
+                            <span class="vitrina-emblema">◎</span><span class="vitrina-kind">GOLEADOR DE LA TEMPORADA</span>
+                            <strong>BOTA DE ORO 2026</strong><span class="vitrina-ganador">Felipe Martínez · 14 goles</span>
+                            <small>2.º lugar: Franco Arteaga · 7 goles</small><span class="vitrina-ver">VER RECONOCIMIENTO ↗</span>
+                        </button>
+                        <button class="vitrina-premio" type="button" data-premio="franco">
+                            <span class="vitrina-emblema">✦</span><span class="vitrina-kind">MEJOR GOL DEL AÑO</span>
+                            <strong>PREMIO FRANCO 2026</strong><span class="vitrina-ganador">Felipe Martínez</span>
+                            <small>Reconocimiento al mejor gol de la temporada.</small><span class="vitrina-ver">VER RECONOCIMIENTO ↗</span>
+                        </button>
+                        <button class="vitrina-premio" type="button" data-premio="asistidor">
+                            <span class="vitrina-emblema">↗</span><span class="vitrina-kind">LÍDER DE ASISTENCIAS</span>
+                            <strong>MAYOR ASISTIDOR 2026</strong><span class="vitrina-ganador">Andrés Rojas · 11 asistencias</span>
+                            <small>2.º lugar: Felipe Martínez · 3 asistencias</small><span class="vitrina-ver">VER RECONOCIMIENTO ↗</span>
+                        </button>
+                    </div>
+                </details>
+            </div>
+            <aside class="record-historico" aria-label="Récord histórico del club">
+                <span>RÉCORD HISTÓRICO DEL CLUB</span>
+                <strong>14</strong>
+                <b>FELIPE MARTÍNEZ</b>
+                <small>MÁXIMO GOLEADOR HISTÓRICO</small>
+            </aside>
         </div>
     </section>
 
@@ -498,6 +472,30 @@
         </div>
         <div id="entrevistaPreguntas" class="entrevista-preguntas"></div>
     </div>
+</div>
+
+
+<!-- MODAL NOTICIAS -->
+<div id="noticiaModal" class="jugador-modal noticia-modal" role="dialog" aria-modal="true" aria-labelledby="noticiaModalTitulo">
+    <article class="noticia-modal-contenido">
+        <button class="cerrar-modal" type="button" onclick="cerrarNoticia()" aria-label="Cerrar noticia">×</button>
+        <span id="noticiaModalCategoria" class="noticia-categoria"></span>
+        <small id="noticiaModalFecha" class="noticia-modal-fecha"></small>
+        <h2 id="noticiaModalTitulo"></h2>
+        <p id="noticiaModalTexto"></p>
+    </article>
+</div>
+
+<!-- MODAL RECONOCIMIENTOS -->
+<div id="premioModal" class="jugador-modal premio-modal" role="dialog" aria-modal="true" aria-labelledby="premioModalTitulo">
+    <article class="premio-modal-contenido">
+        <button class="cerrar-modal" type="button" onclick="cerrarPremio()" aria-label="Cerrar reconocimiento">×</button>
+        <span class="noticia-categoria">VITRINA · TEMPORADA 2026</span>
+        <h2 id="premioModalTitulo"></h2>
+        <p id="premioModalGanador" class="premio-modal-ganador"></p>
+        <p id="premioModalDetalle"></p>
+        <small id="premioModalSegundo"></small>
+    </article>
 </div>
 
 <script src="script.js"></script>
