@@ -8,8 +8,8 @@ const jugadores = {
         descripcion: "Jugador polivalente, vigente ganador del The Best de TEA United 2026",
         foto: "felipe.jpg",
         instagram: "https://www.instagram.com/p1pe_mvrtinez?knvt=MXM3M2R0dTUxZzJscA==",
-        hincha: "COLO-COLO", hinchaSigla: "CC",
-        europeo: "BAYERN MÚNICH", europeoSigla: "FCB"
+        hincha: "COLO-COLO", hinchaSigla: "CC", hinchaEscudo: "colo-colo.png",
+        europeo: "BAYERN MÚNICH", europeoSigla: "FCB", europeoEscudo: "bayern.png"
     },
     andres: {
         nombre: "ANDRÉS ROJAS",
@@ -17,8 +17,8 @@ const jugadores = {
         descripcion: "Aporta en labores defensivas, despejes y asistencias para el equipo.",
         foto: "andres.jpg",
         instagram: "https://www.instagram.com/panic.4tt4ck?gwpx=ZWg0eWIxNndmNXMz",
-        hincha: "HUACHIPATO", hinchaSigla: "HUA",
-        europeo: "AC MILAN", europeoSigla: "ACM"
+        hincha: "HUACHIPATO", hinchaSigla: "HUA", hinchaEscudo: "huachipato.png",
+        europeo: "AC MILAN", europeoSigla: "ACM", europeoEscudo: "ac-milan.png"
     },
     franco: {
         nombre: "FRANCO ARTEAGA",
@@ -27,7 +27,7 @@ const jugadores = {
         foto: "franco.jpg",
         instagram: "https://www.instagram.com/thornfulwonder?cnvx=MXdlMTZ2ZHBjdGZnYQ==",
         hincha: "COLO-COLO", hinchaSigla: "CC",
-        europeo: "REAL MADRID", europeoSigla: "RMA"
+        europeo: "REAL MADRID", europeoSigla: "RMA", europeoEscudo: "real-madrid.png"
     },
     miguel: {
         nombre: "MIGUEL ALFARO",
@@ -35,8 +35,8 @@ const jugadores = {
         descripcion: "Arquero promesa del equipo.",
         foto: "miguel.jpg",
         instagram: "https://www.instagram.com/malf0ox_35?knvt=bHlwdGM4c3Y4ZzBt",
-        hincha: "CURICÓ UNIDO", hinchaSigla: "CU",
-        europeo: "FC BARCELONA", europeoSigla: "FCB"
+        hincha: "CURICÓ UNIDO", hinchaSigla: "CU", hinchaEscudo: "curico-unido.png",
+        europeo: "FC BARCELONA", europeoSigla: "FCB", europeoEscudo: "barcelona.png"
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
@@ -45,7 +45,7 @@ const jugadores = {
         foto: "lukas.jpg",
         instagram: "",
         hincha: "COLO-COLO", hinchaSigla: "CC",
-        europeo: "MANCHESTER UNITED", europeoSigla: "MUFC"
+        europeo: "MANCHESTER UNITED", europeoSigla: "MUFC", europeoEscudo: "manchester-united.png"
     }
 };
 
@@ -115,9 +115,11 @@ function abrirJugador(id) {
     document.getElementById("jugadorNombre").textContent = jugador.nombre;
     document.getElementById("jugadorDescripcion").textContent = jugador.descripcion;
     document.getElementById("jugadorHincha").textContent = jugador.hincha;
-    document.getElementById("jugadorHinchaEscudo").textContent = jugador.hinchaSigla;
+    document.getElementById("jugadorHinchaEscudo").src = jugador.hinchaEscudo;
+    document.getElementById("jugadorHinchaEscudo").alt = "Escudo de " + jugador.hincha;
     document.getElementById("jugadorEuropeo").textContent = jugador.europeo;
-    document.getElementById("jugadorEuropeoEscudo").textContent = jugador.europeoSigla;
+    document.getElementById("jugadorEuropeoEscudo").src = jugador.europeoEscudo;
+    document.getElementById("jugadorEuropeoEscudo").alt = "Escudo de " + jugador.europeo;
 
     const instagram = document.getElementById("jugadorInstagram");
     if (jugador.instagram) {
