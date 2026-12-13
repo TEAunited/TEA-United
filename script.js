@@ -40,7 +40,7 @@ const jugadores = {
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
-        posicion: "TV WITHOUT CONTROL",
+        posicion: "STOLEN TV",
         descripcion: "Jugador de TEA United.",
         foto: "lukas.jpg",
         instagram: "",
