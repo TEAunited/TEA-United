@@ -26,7 +26,7 @@ const jugadores = {
         descripcion: "Segundo máximo goleador del equipo en el año 2026, con 7 goles.",
         foto: "franco.jpg",
         instagram: "https://www.instagram.com/thornfulwonder?cnvx=MXdlMTZ2ZHBjdGZnYQ==",
-        hincha: "COLO-COLO", hinchaSigla: "CC",
+        hincha: "COLO-COLO", hinchaSigla: "CC", hinchaEscudo: "colo-colo.png",
         europeo: "REAL MADRID", europeoSigla: "RMA", europeoEscudo: "real-madrid.png"
     },
     miguel: {
@@ -44,7 +44,7 @@ const jugadores = {
         descripcion: "Jugador de TEA United.",
         foto: "lukas.jpg",
         instagram: "",
-        hincha: "COLO-COLO", hinchaSigla: "CC",
+        hincha: "COLO-COLO", hinchaSigla: "CC", hinchaEscudo: "colo-colo.png",
         europeo: "MANCHESTER UNITED", europeoSigla: "MUFC", europeoEscudo: "manchester-united.png"
     }
 };
