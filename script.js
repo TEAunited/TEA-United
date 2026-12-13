@@ -7,35 +7,45 @@ const jugadores = {
         posicion: "COARSE SALT",
         descripcion: "Jugador polivalente, vigente ganador del The Best de TEA United 2026",
         foto: "felipe.jpg",
-        instagram: "https://www.instagram.com/p1pe_mvrtinez?knvt=MXM3M2R0dTUxZzJscA=="
+        instagram: "https://www.instagram.com/p1pe_mvrtinez?knvt=MXM3M2R0dTUxZzJscA==",
+        hincha: "COLO-COLO", hinchaSigla: "CC",
+        europeo: "BAYERN MÚNICH", europeoSigla: "FCB"
     },
     andres: {
         nombre: "ANDRÉS ROJAS",
         posicion: "CACA'",
         descripcion: "Aporta en labores defensivas, despejes y asistencias para el equipo.",
         foto: "andres.jpg",
-        instagram: "https://www.instagram.com/panic.4tt4ck?gwpx=ZWg0eWIxNndmNXMz"
+        instagram: "https://www.instagram.com/panic.4tt4ck?gwpx=ZWg0eWIxNndmNXMz",
+        hincha: "HUACHIPATO", hinchaSigla: "HUA",
+        europeo: "AC MILAN", europeoSigla: "ACM"
     },
     franco: {
         nombre: "FRANCO ARTEAGA",
         posicion: "BROCCOLI",
         descripcion: "Segundo máximo goleador del equipo en el año 2026, con 7 goles.",
         foto: "franco.jpg",
-        instagram: "https://www.instagram.com/thornfulwonder?cnvx=MXdlMTZ2ZHBjdGZnYQ=="
+        instagram: "https://www.instagram.com/thornfulwonder?cnvx=MXdlMTZ2ZHBjdGZnYQ==",
+        hincha: "COLO-COLO", hinchaSigla: "CC",
+        europeo: "REAL MADRID", europeoSigla: "RMA"
     },
     miguel: {
         nombre: "MIGUEL ALFARO",
         posicion: "CRISTAL",
         descripcion: "Arquero promesa del equipo.",
         foto: "miguel.jpg",
-        instagram: "https://www.instagram.com/malf0ox_35?knvt=bHlwdGM4c3Y4ZzBt"
+        instagram: "https://www.instagram.com/malf0ox_35?knvt=bHlwdGM4c3Y4ZzBt",
+        hincha: "CURICÓ UNIDO", hinchaSigla: "CU",
+        europeo: "FC BARCELONA", europeoSigla: "FCB"
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
         posicion: "TV WITHOUT CONTROL",
         descripcion: "Jugador de TEA United.",
         foto: "lukas.jpg",
-        instagram: ""
+        instagram: "",
+        hincha: "COLO-COLO", hinchaSigla: "CC",
+        europeo: "MANCHESTER UNITED", europeoSigla: "MUFC"
     }
 };
 
@@ -104,6 +114,10 @@ function abrirJugador(id) {
     document.getElementById("jugadorPosicion").textContent = jugador.posicion;
     document.getElementById("jugadorNombre").textContent = jugador.nombre;
     document.getElementById("jugadorDescripcion").textContent = jugador.descripcion;
+    document.getElementById("jugadorHincha").textContent = jugador.hincha;
+    document.getElementById("jugadorHinchaEscudo").textContent = jugador.hinchaSigla;
+    document.getElementById("jugadorEuropeo").textContent = jugador.europeo;
+    document.getElementById("jugadorEuropeoEscudo").textContent = jugador.europeoSigla;
 
     const instagram = document.getElementById("jugadorInstagram");
     if (jugador.instagram) {
