@@ -460,3 +460,53 @@ footer p { color:#a99a94; font-size:11px; }
 .record-historico small { margin-top:7px; color:var(--gold-soft); font-size:7px; }
 @media(max-width:800px) { .vitrina-layout { grid-template-columns:1fr; } .record-historico { position:static; justify-self:end; width:min(100%,220px); } }
 @media(max-width:600px) { .noticias-secundarias { grid-template-columns:1fr; } .noticia-mini { min-height:auto; } .vitrina-premios { grid-template-columns:1fr; padding:11px; } .vitrina-premio { min-height:190px; } .vitrina-temporada summary { padding:17px; gap:10px; } .vitrina-temporada summary span { font-size:27px; } .vitrina-temporada summary small { font-size:7px; } }
+
+
+/* Colaborador oficial: Astra Standalone */
+.sponsors-section .colaboradores-grid {
+    width:min(100%, 1000px);
+    margin:0 auto 34px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 280px));
+    justify-content:center;
+    gap:18px;
+}
+.colaborador-card {
+    min-height:270px;
+    padding:25px 22px 22px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    text-decoration:none;
+    border:1px solid rgba(228,189,99,.28);
+    border-radius:8px;
+    background:linear-gradient(155deg, rgba(255,255,255,.065), rgba(255,255,255,.018));
+    transition:transform .22s ease, border-color .22s ease, background .22s ease, box-shadow .22s ease;
+}
+.colaborador-card:hover, .colaborador-card:focus-visible {
+    transform:translateY(-5px);
+    border-color:var(--gold);
+    background:linear-gradient(155deg, rgba(228,189,99,.12), rgba(255,255,255,.025));
+    box-shadow:var(--shadow);
+    outline:none;
+}
+.colaborador-logo-wrap {
+    width:112px; height:112px; margin-bottom:18px;
+    display:grid; place-items:center;
+    border-radius:18px;
+    background:#18060b;
+    border:1px solid rgba(255,255,255,.09);
+    overflow:hidden;
+}
+.colaborador-logo { width:100%; height:100%; object-fit:cover; }
+.colaborador-tipo { color:var(--gold); font-size:8px; font-weight:900; letter-spacing:.15em; }
+.colaborador-card h3 { margin:8px 0 12px; color:#fff; font:22px/1.15 Georgia,serif; }
+.colaborador-visitar { color:#d6c7bd; font-size:9px; font-weight:900; letter-spacing:.13em; transition:color .2s ease; }
+.colaborador-card:hover .colaborador-visitar, .colaborador-card:focus-visible .colaborador-visitar { color:var(--gold); }
+.sponsors-section .sponsor-contact { margin-top:8px; }
+@media(max-width:600px) {
+    .sponsors-section .colaboradores-grid { grid-template-columns:minmax(0, 1fr); max-width:320px; }
+    .colaborador-card { min-height:245px; }
+}
