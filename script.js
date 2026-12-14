@@ -40,7 +40,7 @@ const jugadores = {
     },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
-        posicion: "STOLEN TV",
+        posicion: "TV WITHOUT CONTROL",
         descripcion: "Jugador de TEA United.",
         foto: "lukas.jpg",
         instagram: "",
@@ -67,9 +67,16 @@ const entrevistas = {
         ["Si tuvieras que definir a TEA United en una sola frase, ¿cuál sería y por qué?", "Diría DIVERSIÓN ya que la mayoría de los partidos siempre va a haber una vez en la que vamos a reirnos y/o celebrar de forma divertida"]
     ],
     andres: [
-        ["¿Qué es lo que más aportas al equipo?", "Intento aportar compromiso, esfuerzo y ayudar al equipo tanto en defensa como en ataque."],
-        ["¿Cuál ha sido tu mejor recuerdo en TEA United?", "Uno de mis mejores recuerdos es compartir los partidos y momentos importantes con el equipo."],
-        ["¿Qué te gustaría conseguir con el club?", "Me gustaría que sigamos creciendo y consiguiendo buenos resultados."]
+        ["¿Cómo describirías tu papel dentro de TEA United?", "No aparezco metiendo goles, pero estoy en los momentos importantes."],
+        ["Como jugador defensivo, ¿qué tan importante consideras recuperar y despejar balones?", "Bueno en casos extremos de marcaje, pero malo en situaciones obvias de pase."],
+        ["También has aportado varias asistencias. ¿Te gusta participar en el ataque?", "Lo he hecho, pero no es lo mío, ya que soy más de asistir que de meter gol."],
+        ["¿Cuál ha sido tu mejor actuación defendiendo la camiseta de TEA United?", "Todos los derbis entre TEA vs. PIE."],
+        ["¿Qué haces cuando el equipo está bajo mucha presión del rival?", "Intento quebrar jugadas y veo dónde podría haber un buen pase."],
+        ["¿Qué tan importante es la comunicación con tus compañeros durante un partido?", "Baja, ya que casi nunca hablan y nunca me dan pase aunque grite :v"],
+        ["¿Qué delantero rival te ha costado más marcar?", "El Gato (Gastón Herrera)."],
+        ["¿Qué crees que puedes mejorar como jugador?", "El gol."],
+        ["¿Te gustaría asumir más responsabilidades dentro del equipo?", "Si se puede, sí, pero no me preocupa."],
+        ["¿Qué esperas conseguir con TEA United en la próxima temporada?", "Ganar el The Best de TEA United, obvio."]
     ],
     franco: [
         ["¿Cómo te has sentido jugando en TEA United desde que comenzó el equipo?", "Desde que empezamos a jugar en el equipo, me he sentido muy bien con mis amigos. Suelo arruinarla en momentos importantes, pero aun así sigo intentando salir adelante y ayudar al equipo durante los partidos."],

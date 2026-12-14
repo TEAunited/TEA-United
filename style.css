@@ -44,11 +44,18 @@ header {
     backdrop-filter:blur(18px);
 }
 .logo {
+    display:flex; align-items:center; justify-content:center; gap:11px;
     color:var(--cream); text-decoration:none;
     font-size:20px; line-height:1.1; font-weight:900;
     letter-spacing:.19em;
 }
+.logo-escudo {
+    width:42px; height:42px; object-fit:contain;
+    filter:drop-shadow(0 2px 7px rgba(0,0,0,.35));
+}
 .logo:hover { color:var(--gold); }
+.logo:hover .logo-escudo { transform:scale(1.05); }
+.logo-escudo { transition:transform .2s ease; }
 nav {
     width:min(100%,1100px);
     display:flex; align-items:center; justify-content:center;
@@ -302,7 +309,8 @@ footer p { color:#a99a94; font-size:11px; }
 @media (max-width:600px) {
     :root { --header-height:104px; }
     header { min-height:var(--header-height); gap:8px; padding:12px 10px 9px; }
-    .logo { font-size:17px; letter-spacing:.17em; }
+    .logo { font-size:17px; letter-spacing:.17em; gap:8px; }
+    .logo-escudo { width:35px; height:35px; }
     nav { gap:4px; justify-content:flex-start; }
     nav a { padding:7px 10px; font-size:10px; }
     .hero { min-height:calc(88svh - var(--header-height)); padding:75px 18px 65px; }
