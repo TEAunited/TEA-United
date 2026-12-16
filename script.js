@@ -42,7 +42,7 @@ const jugadores = {
         nombre: "JUAN PABLO HUAIQUIVIL",
         dorsal: "5",
         posicion: "DEVIL",
-        descripcion: "Volante de contención de estilo físico, con buen remate de distancia. También puede desempeñarse en defensa. Se caracteriza por su entrega y por motivar constantemente a sus compañeros.",
+        descripcion: "Volante de contención de estilo físico, con buen remate de distancia. Se caracteriza por su entrega y por motivar constantemente a sus compañeros.",
         foto: "juan-pablo.jpg",
         instagram: "",
         hincha: "CURICÓ UNIDO", hinchaSigla: "CU", hinchaEscudo: "curico-unido.png",
