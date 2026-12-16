@@ -38,6 +38,16 @@ const jugadores = {
         hincha: "CURICÓ UNIDO", hinchaSigla: "CU", hinchaEscudo: "curico-unido.png",
         europeo: "FC BARCELONA", europeoSigla: "FCB", europeoEscudo: "barcelona.png"
     },
+    juanpablo: {
+        nombre: "JUAN PABLO",
+        dorsal: "5",
+        posicion: "MEDIOCAMPISTA DEFENSIVO",
+        descripcion: "Volante de contención de estilo físico, con buen remate de distancia. También puede desempeñarse en defensa y otras posiciones de campo, excepto como portero. Se caracteriza por su entrega y por motivar constantemente a sus compañeros.",
+        foto: "juan-pablo.jpg",
+        instagram: "",
+        hincha: "CURICÓ UNIDO", hinchaSigla: "CU", hinchaEscudo: "curico-unido.png",
+        europeo: "LIVERPOOL FC", europeoSigla: "LFC", europeoEscudo: "liverpool.png"
+    },
     lukas: {
         nombre: "LUKAS BENÍTEZ",
         posicion: "TV WITHOUT CONTROL",
@@ -102,6 +112,17 @@ const entrevistas = {
         ["¿Qué crees que necesita TEA United para convertirse en un equipo más competitivo?", "Tener mas disciplina y tomarse mas enserio los partidos ademas de estar todo el partido enfocados en ganar"],
         ["Si pudieras cambiar algo de tu rendimiento en los partidos anteriores, ¿qué cambiarías?", "Recibir menos goles"]
     ],
+    juanpablo: [
+        ["¿Cómo te sientes al llegar a TEA United y qué te motivó a formar parte del equipo?", "Me siento bastante afortunado, debido a que como futbolista me encanta el fútbol. Muchas gracias por la oportunidad. Me motivaron el compañerismo y el deporte; también vine a buscar oportunidades."],
+        ["¿Qué pensaste cuando conociste al equipo y cuáles fueron tus primeras impresiones?", "La verdad, me sentí impresionado porque no pensaba que sería tan ordenado y tan serio. Pensé que sería como cualquier equipo de por ahí. Mi primera impresión fue el compañerismo: mis compañeros nunca dejan de apoyar."],
+        ["¿Cómo describirías tu estilo de juego y qué crees que te diferencia de otros jugadores?", "Mi estilo de juego se centra más en el juego brusco o físico y también en el uso de mi tiro de distancia. Diría que me diferencia que, a pesar de ir perdiendo o ganando, jugaré con las mismas ganas y motivaré al equipo como sea."],
+        ["¿Cuál es tu regate favorito y qué sientes cuando consigues superar a un rival?", "La verdad, no tengo uno en específico. Trato de utilizar la mayor cantidad de recursos posibles, así que no tengo uno preferido. Al superar a un rival me siento con tanta confianza como si fluyera entre todos."],
+        ["¿Cómo te describirías como persona dentro y fuera de la cancha?", "Me describiría como un buen compañero, alguien que nunca dejará de motivarlos ni los dejará nunca de lado, dentro y fuera de la cancha."],
+        ["¿Qué compañero de TEA United te ha llamado más la atención y con quién te gustaría formar una gran sociedad?", "Me llamó la atención Miguel Alfaro, debido a que principalmente su fuerte no es el fútbol, pero siempre pone todo de él. Me gustaría fortalecer el vínculo con todos para poder complementarnos y jugar bien con todos."],
+        ["¿Qué esperas aportar al equipo y qué te gustaría conseguir durante tu etapa en TEA United?", "Me gustaría aportar goles y asistencias, también poder ayudar a mejorar a mis compañeros y ojalá ganar todos los partidos durante mi etapa en el club."],
+        ["¿Tienes algún objetivo personal que te gustaría alcanzar con la camiseta de TEA United?", "Me gustaría tener una racha de partidos ganados y lograr ser el máximo asistidor o el máximo goleador. Me comprometería a dar todo de mí y nunca rendirme."],
+        ["¿Qué mensaje les dejarías a los hinchas de TEA United antes de tu debut?", "Les diría a los hinchas que gracias por confiar en mí, sobre todo en el club, y que no los decepcionaré nunca. Mientras el 5 esté en mi espalda, nunca dejaré de rendirme y daré todo de mí para que el equipo triunfe cada día, avancemos y ganemos como club."]
+    ],
     lukas: [
         ["¿Cómo describirías tu forma de jugar?", "Intento adaptarme a lo que necesita el equipo y dar lo mejor de mí en cada partido."],
         ["¿Qué es lo que más te gusta del equipo?", "Compartir con mis compañeros y ser parte de TEA United."],
@@ -121,12 +142,17 @@ function abrirJugador(id) {
     document.getElementById("jugadorPosicion").textContent = jugador.posicion;
     document.getElementById("jugadorNombre").textContent = jugador.nombre;
     document.getElementById("jugadorDescripcion").textContent = jugador.descripcion;
-    document.getElementById("jugadorHincha").textContent = jugador.hincha;
-    document.getElementById("jugadorHinchaEscudo").src = jugador.hinchaEscudo;
-    document.getElementById("jugadorHinchaEscudo").alt = "Escudo de " + jugador.hincha;
-    document.getElementById("jugadorEuropeo").textContent = jugador.europeo;
-    document.getElementById("jugadorEuropeoEscudo").src = jugador.europeoEscudo;
-    document.getElementById("jugadorEuropeoEscudo").alt = "Escudo de " + jugador.europeo;
+    const clubes = document.querySelector(".clubes-jugador");
+    const tieneClubes = Boolean(jugador.hincha && jugador.europeo);
+    clubes.style.display = tieneClubes ? "grid" : "none";
+    if (tieneClubes) {
+        document.getElementById("jugadorHincha").textContent = jugador.hincha;
+        document.getElementById("jugadorHinchaEscudo").src = jugador.hinchaEscudo;
+        document.getElementById("jugadorHinchaEscudo").alt = "Escudo de " + jugador.hincha;
+        document.getElementById("jugadorEuropeo").textContent = jugador.europeo;
+        document.getElementById("jugadorEuropeoEscudo").src = jugador.europeoEscudo;
+        document.getElementById("jugadorEuropeoEscudo").alt = "Escudo de " + jugador.europeo;
+    }
 
     const instagram = document.getElementById("jugadorInstagram");
     if (jugador.instagram) {
