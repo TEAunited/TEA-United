@@ -39,10 +39,10 @@ const jugadores = {
         europeo: "FC BARCELONA", europeoSigla: "FCB", europeoEscudo: "barcelona.png"
     },
     juanpablo: {
-        nombre: "JUAN PABLO",
+        nombre: "JUAN PABLO HUAIQUIVIL",
         dorsal: "5",
-        posicion: "MEDIOCAMPISTA DEFENSIVO",
-        descripcion: "Volante de contención de estilo físico, con buen remate de distancia. También puede desempeñarse en defensa y otras posiciones de campo, excepto como portero. Se caracteriza por su entrega y por motivar constantemente a sus compañeros.",
+        posicion: "DEVIL",
+        descripcion: "Volante de contención de estilo físico, con buen remate de distancia. También puede desempeñarse en defensa. Se caracteriza por su entrega y por motivar constantemente a sus compañeros.",
         foto: "juan-pablo.jpg",
         instagram: "",
         hincha: "CURICÓ UNIDO", hinchaSigla: "CU", hinchaEscudo: "curico-unido.png",
